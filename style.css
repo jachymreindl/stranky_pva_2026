@@ -47,6 +47,7 @@ h1 {
   padding: 10px 12px;
   background-color: #f3f4f6;
   border-left: 3px solid #1d4ed8;
+  line-height: 1.6;
 }
 
 h2 {
@@ -75,4 +76,9 @@ footer {
   text-align: center;
   font-size: 12px;
   color: #666666;
+}
+
+.cervene {
+  color: #dc2626;
+  font-weight: bold;
 }
